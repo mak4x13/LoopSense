@@ -69,7 +69,7 @@ ros2 launch robot_patrol start_patrolling.launch.py
 ```bash
 mkdir -p ~/ros2_ws/src
 cd ~/ros2_ws/src
-git clone <YOUR_GITHUB_REPO_URL>
+git clone https://github.com/mak4x13/LoopSense.git
 ```
 
 2. Install dependencies, build, source:
@@ -110,4 +110,3 @@ You should see logs like:
 [INFO] [patrol_node]: Completed revolution #1
 [INFO] [patrol_node]: Completed revolution #2
 ```
-
